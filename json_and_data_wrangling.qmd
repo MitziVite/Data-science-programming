@@ -1,0 +1,31 @@
+---
+title: "JSON and Data Wrangling"
+subtitle: "Unit 2 - Cleaning and Reshaping US Flight Delay Data"
+---
+
+## Overview
+
+This unit works with a JSON dataset of US flight delays, pulled directly from a URL with `requests` and loaded into `polars`. The focus is on wrangling messy, real-world data: creating derived columns, aggregating by group, handling missing/invalid values, and reshaping data for comparison.
+
+Across these tasks I practiced:
+
+- Reading JSON from a URL into a Polars DataFrame
+- Creating conditional columns (e.g. mapping months to seasons) with `pl.when`/`pl.then`
+- Cleaning columns that contain invalid sentinel values (like `-999` or `"1500+"`)
+- Aggregating data by group (airport, year) to compare summary statistics
+- Identifying and converting problematic values to proper missing values
+- Comparing categories with bar charts, boxplots, and pivot tables
+
+## Tasks
+
+- [Task 1 - Flights: Column Creation Advanced](2_JSON_and_Data_Wrangling/1_Flights_Column _Creation_Advanced.qmd)
+  Creating a `season` column from the month, cleaning the `num_of_*` delay columns, and calculating a combined weather-delay metric, visualized with a boxplot by season.
+
+- [Task 2 - Flights: Aggregation](2_JSON_and_Data_Wrangling/2_Flights_Aggregation.qmd)
+  Aggregating flight records by airport and year, defining a "worst delays" metric, and comparing airports with a summary table and a barplot.
+
+- [Task 3 - Missing Data](2_JSON_and_Data_Wrangling/3_Missing_Data.qmd)
+  Re-loading the raw dataset and identifying values that are impossible or non-sensical, converting them to proper missing values (`null`) and documenting the process.
+
+- [STRETCH: Comparing Delay Types - Pivot](2_JSON_and_Data_Wrangling/STRETCH_Comparing_Delay_Types_Pivot.qmd)
+  Comparing the proportion of flights delayed by Carrier, Security, and Late Aircraft using a pivoted table and a chart to determine which delay type is worst.

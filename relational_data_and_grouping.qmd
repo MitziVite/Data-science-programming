@@ -1,0 +1,29 @@
+---
+title: "Relational Data and Grouping"
+subtitle: "Unit 3 - Querying the Lahman Baseball Database"
+---
+
+## Overview
+
+This unit works with the Lahman baseball SQLite database, a relational database with separate tables for batting, salaries, schools, and fielding. The focus is on writing SQL queries against a relational database and combining that with Polars for further analysis and grouping.
+
+Across these tasks I practiced:
+
+- Writing SQL queries (aggregation, filtering, sorting) directly against a SQLite database
+- Calculating grouped statistics such as batting average by year and by career
+- Joining multiple tables (salaries, college playing history, fielding position) into a single Polars DataFrame
+- Building summary tables and charts from the joined/grouped results
+
+## Tasks
+
+- [Task 1 - DataBaseBall](3_Relational_Data_and_Grouping/1_DataBaseBall.qmd)
+  Using Polars to calculate batting average per player per year, and separately over each player's full career, filtered by a minimum number of at-bats.
+
+- [Task 2 - SQL](3_Relational_Data_and_Grouping/2_SQL.qmd)
+  Writing SQL queries to calculate batting average per year and per career directly in the database, with increasing filter thresholds on at-bats.
+
+- [Task 3 - Joins](3_Relational_Data_and_Grouping/3_Joins.qmd)
+  Joining the salaries and college-playing tables to find baseball players who attended BYU-Idaho, then comparing two teams on a metric of choice with a Lets-Plot chart.
+
+- [STRETCH: Longevity](3_Relational_Data_and_Grouping/STRETCH_Longevity.qmd)
+  Identifying the players with the longest MLB careers and summarizing average salary by fielding position.
