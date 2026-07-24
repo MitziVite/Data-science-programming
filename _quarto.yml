@@ -3,13 +3,11 @@ project:
   output-dir: docs
   render:
     - "*.qmd"
-    - "**/*.qmd"
-    - "!Final/"
 
 website:
   title: "Mitzi Vite - Data Science Portfolio"
   back-to-top-navigation: true
-  repo-url: https://github.com/MitziVite/DS-Programming
+  repo-url: https://github.com/MitziVite/Data-science-programming
   #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
 
   page-footer:
@@ -27,99 +25,8 @@ website:
         file: index.qmd
       - text: "My Resume"
         file: resume.qmd
-      - text: "Data Basics and Plotting"
-        file: data_basics_and_plotting.qmd
-      - text: "JSON and Data Wrangling"
-        file: json_and_data_wrangling.qmd
-      - text: "Relational Data and Grouping"
-        file: relational_data_and_grouping.qmd
-      - text: "Machine Learning Basics"
-        file: ml_basics.qmd
-      - text: "Star Wars"
-        file: star_wars.qmd
 
   # learn more about navication here https://quarto.org/docs/websites/website-navigation.html
-  # comment out any of the sections below to turn off the sidebar
-
-  sidebar:
-    - title: "Data Basics and Plotting"
-      style: "docked"
-      background: light
-      contents:
-        - text: "Data Basics and Plotting"
-          file: data_basics_and_plotting.qmd
-        - text: "---"
-        - text: "Task 1 - Exploring Names"
-          file: 1_data_basics_and_plotting/1_exploring_names.qmd
-        - text: "Task 2 - Famous Names and You"
-          file: 1_data_basics_and_plotting/2_famous_names_and_you.qmd
-        - text: "Task 3: Creating New Columns"
-          file: 1_data_basics_and_plotting/3_creating_new_columns.qmd
-        - text: "STRETCH: Elliot"
-          file: 1_data_basics_and_plotting/stretch_elliot.qmd
-    - title: "JSON and Data Wrangling"
-      style: "docked"
-      background: light
-      contents:
-        - text: "JSON and Data Wrangling"
-          file: json_and_data_wrangling.qmd
-        - text: "---"
-        - text: "Task 1: Flights - Column Creation Advanced"
-          file: 2_JSON_and_Data_Wrangling/1_Flights_Column_Creation_Advanced.qmd
-        - text: "Task 2: Flights - Aggregation"
-          file: 2_JSON_and_Data_Wrangling/2_Flights_Aggregation.qmd
-        - text: "Task 3: Missing Data"
-          file: 2_JSON_and_Data_Wrangling/3_Missing_Data.qmd
-        - text: "STRETCH: Comparing Delay Types - Pivot"
-          file: 2_JSON_and_Data_Wrangling/stretch_comparing_delay_types_pivot.qmd 
-    - title: "Relational Data and Grouping"
-      style: "docked"
-      background: light
-      contents:
-        - text: "Relational Data and Grouping"
-          file: relational_data_and_grouping.qmd
-        - text: "---"
-        - text: "Task 1: DataBaseBall"
-          file: 3_relational_data_and_grouping/1_dataBaseBall.qmd
-        - text: "Task 2: SQL"
-          file: 3_relational_data_and_grouping/2_SQL.qmd
-        - text: "Task 3: Joins"
-          file: 3_relational_data_and_grouping/3_Joins.qmd
-        - text: "STRETCH: Longevity"
-          file: 3_relational_data_and_grouping/stretch_longevity.qmd
-    - title: "Machine Learning Basics"
-      style: "docked"
-      background: light
-      contents:
-        - text: "Machine Learning Basics"
-          file: ml_basics.qmd
-        - text: "---"
-        - text: "Task 1: Can you predict that?"
-          file: 4_unit_4_machine_learning_basics/1_can_you_predict_that.qmd
-        - text: "Task 2: How good is it, really?"
-          file: 4_unit_4_machine_learning_basics/2_how_good_is_it_really.qmd
-        - text: "Task 3: Show me"
-          file: 4_unit_4_machine_learning_basics/3_show_me.qmd
-        - text: "STRETCH: Regression ML"
-          file: 4_unit_4_machine_learning_basics/stretch_regression_ml.qmd
-    - title: "Star Wars"
-      style: "docked"
-      background: light
-      contents:
-        - text: "Star Wars"
-          file: star_wars.qmd
-        - text: "---"
-        - text: "Task 1: Regex"
-          file: 5_star_wars/1_regex.qmd
-        - text: "Task 2: Recoding Variables to Prep for ML"
-          file: 5_star_wars/2_recoding_variables_to_prep_for_ml.qmd
-        - text: "Task 3: Star Wars for Dummies"
-          file: 5_star_wars/3_star_wars_for_dummies.qmd
-        - text: "STRETCH: Can you validate me?"
-          file: 5_star_wars/stretch_can_you_validate_me.qmd
-        - text: "Executive Summary"
-          file: 5_star_wars/executive_summary.qmd
-
 
 format:
   html:

@@ -1,0 +1,13 @@
+---
+title: "Home"
+---
+
+# Hi, I'm Mitzi Vite
+
+Junior Full-Stack Software Engineer studying Software Engineering at Brigham Young University–Idaho, with a focus on full-stack web development, data-driven applications, and machine learning.
+
+This site is my professional portfolio — check out my [resume](resume.qmd) to learn more about my experience, skills, and projects.
+
+📍 Lehi, UT
+🌐 [mitzivite.com](https://www.mitzivite.com)
+💼 [LinkedIn](https://www.linkedin.com/in/mitzi-vite)
